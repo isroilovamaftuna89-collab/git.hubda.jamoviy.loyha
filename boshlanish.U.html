@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>PASSWORD CHECKER</h1>
+        <p>Parolingiz qanchalik kuchli ekanini tekshiring!</p>
+
+        <div class="password-box">
+            <input
+                type="password"
+                id="password"
+                placeholder="Parolingizni kiriting"
+            >
+            <button id="togglePassword">Ko‘rsatish</button>
+        </div>
+
+        <button id="checkButton">Parolni tekshirish</button>
+
+        <div class="result">
+            <h3 id="strength">Natija: kutilmoqda</h3>
+            <div class="strength-bar">
+                <div id="strengthFill"></div>
+            </div>
+            <ul>
+                <li id="length">Kamida 8 ta belgi</li>
+                <li id="uppercase">Katta harf mavjud</li>
+                <li id="number">Raqam mavjud</li>
+                <li id="special">Maxsus belgi mavjud</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
